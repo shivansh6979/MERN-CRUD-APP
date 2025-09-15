@@ -1,0 +1,87 @@
+.form-section{
+    color: black !important;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    height: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    flex-direction: column;
+}
+
+img{
+    border-radius: 0.55pc;
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+}
+
+.img-wrapper{
+    height: 250px;
+    width: 170px;
+}
+
+hr{
+    width: 70%;
+    margin-bottom: 2rem;
+}
+
+.form-heading{
+    font-size: xx-large;
+    font-weight: 100 !important;
+    padding-left: 1rem;
+}
+
+
+.btn-wrappers{
+    display: flex;
+    justify-content: center;
+    gap: 0.25rem;
+    margin-top: 2rem;
+}
+
+.label-wrapper{
+   display: flex;
+   flex-direction: column;
+   font-size: larger;
+   justify-content: center;
+   gap: 2rem;
+   width: 15%;
+   align-items: flex-start;
+}
+
+.input-wrapper {
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   gap: 2rem;
+   width: 100%;
+   align-items: flex-start;
+
+}
+.input-wrapper .input-box {
+    width: 60%;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 0.3pc;
+    color: black;
+    height: 2rem;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+textarea{
+    width: 60%;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 0.3pc;
+    color: black;
+    height: 2rem;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+.input-label-wrapper{
+    display: flex;
+    gap: 3rem;
+    width: 100%;
+}

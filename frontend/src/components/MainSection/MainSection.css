@@ -1,0 +1,60 @@
+.mainSection{
+    /* padding: 1rem; */
+    color: black !important;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    height: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+img{
+    border-radius: 0.8pc;
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.card img:hover {
+    transform: scale(1.1); 
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.img-wrapper{
+    height: 225px;
+    width: 142px;
+}
+
+.book-title{
+    text-overflow: ellipsis;
+    width: 260px;
+    overflow: hidden;
+    display: inline-block;
+    white-space: nowrap;  
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    margin-top:10px ;
+}
+
+.book-description{
+   font-weight: 100 !important;
+   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.btn-wrapper{
+    display: flex;
+    justify-content: center;
+    gap: 0.25rem;
+    margin-top: 1rem;
+}
+
+.new-book{
+    display:block;
+    margin-left:1rem
+}
